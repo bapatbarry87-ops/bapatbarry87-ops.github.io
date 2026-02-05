@@ -1,0 +1,13 @@
+---
+title: "Post With Code"
+author: "Bapaté BARRY"
+date: "2026-02-03"
+categories: [code, analysis, r]
+image: "image.jpg"
+---
+
+This is a post with executable code.
+
+```{r}
+1 + 1
+```
